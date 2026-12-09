@@ -1,4 +1,4 @@
-FROM alpine:3.14.2
+FROM alpine:3.25.0
 
 ENTRYPOINT [ "echo" ]
 CMD [ "Hello world!" ]
